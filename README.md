@@ -13,27 +13,6 @@
 
 ---
 
-### Featured Project
-
- **[Best Ride](https://github.com/simofb21/Best-Ride)** 
-*My main focus right now! Check it out to see what I'm currently working on.*
-
----
-
-
----
-
-### GitHub Stats
-| Linguaggio | Percentuale |
-|------------|-------------|
-| Vue | 41.66% |
-| HTML | 19.54% |
-| TypeScript | 16.64% |
-| Java | 7.69% |
-| CSS | 6.55% |
-| Python | 4.39% |
-| JavaScript | 2.92% |
-| C++ | 0.61% |
 ###  Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simone-fusar-bassini-7407003b4)
